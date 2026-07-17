@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>MyPortfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div>
+            <p>Hello, I'm</p>
+            <h1>Priyanshi</h1>
+            <h2>Computer Science Student</h2>
+            <p>
+                I am passionate about web development, programming,
+                and building useful applications.
+            </p>
+            <a href="#projects" class="btn">View My Projects</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="heading">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a B.Tech Computer Science and Engineering student.
+                I enjoy learning new technologies and developing
+                creative web applications. My goal is to improve my
+                technical skills and build impactful software projects.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="heading">My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">Python</div>
+            <div class="skill">Node.js</div>
+            <div class="skill">MongoDB</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="heading">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A full-stack personal portfolio website created
+                    using HTML, CSS, JavaScript, Node.js and MongoDB.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>To-Do Application</h3>
+                <p>
+                    A simple task management application that allows
+                    users to add and manage daily tasks.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A project for managing student information
+                    and academic records.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="heading">Contact Me</h2>
+
+        <form id="contactForm">
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p id="responseMessage"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Priyanshi | Personal Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
